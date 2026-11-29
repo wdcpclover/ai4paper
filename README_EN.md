@@ -23,9 +23,15 @@
 
 ## Overview
 
-**AI4Paper** is an all-in-one AI research workbench available both as a **Zotero 7 / 8 / 9 / 10 plugin** and as a **zero-install web workspace** ([app.ai4paper.pro/agent](https://app.ai4paper.pro/agent)), alongside desktop apps (macOS / Windows), Word / WPS add-ins, and browser extensions.
+**AI4Paper** is an all-in-one **Zotero 7 / 8 / 9 / 10 AI plugin** and **zero-install web research workbench** ([app.ai4paper.pro/agent](https://app.ai4paper.pro/agent)) designed for full-text bilingual PDF translation, JCR/CAS journal ranking badges, traceable personal library Q&A, and evidence-backed literature reviews.
 
-Instead of stitching together five separate tools for search, translation, journal metrics, note-taking, and review drafting, AI4Paper keeps the entire literature workflow connected and grounded in your real papers.
+## Quick Install (Zotero 7–10)
+
+1. Download the latest `.xpi` file from [GitHub Releases](https://github.com/wdcpclover/ai4paper/releases).
+2. Open Zotero → **Tools → Plugins** (or **Add-ons**) → click the gear icon → **Install Plugin From File…** → select the `.xpi` file and restart Zotero.
+3. Or start immediately with zero installation at [app.ai4paper.pro/agent](https://app.ai4paper.pro/agent).
+
+> Chinese guides: [Zotero 插件推荐与安装指南](docs/zotero-plugins-guide.md) · [Zotero PDF 全文翻译指南](docs/zotero-pdf-translate.md) · [Zotero 期刊分区显示指南](docs/zotero-journal-ranking-impact-factor.md)
 
 ## Key Capabilities
 

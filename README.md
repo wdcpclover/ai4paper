@@ -38,15 +38,23 @@
 
 ---
 
-> **AI4Paper 是一款 Zotero AI 插件(Zotero AI plugin),也有免安装的网页版。** 在 Zotero 里就能做到:**整篇 PDF 全文翻译**(双语对照、尽量保持原版排版)、**划词翻译**、对着文库**提问并溯源**、**AI 精读**论文,并在文献列表里直接看到**期刊分区与影响因子**。适配 Zotero 7–10。
+> **AI4Paper 是一款适配 Zotero 7–10 的 Zotero AI 插件（Zotero AI Plugin），同时提供免安装网页版（[app.ai4paper.pro](https://app.ai4paper.pro)）。** 安装后即可在 Zotero 内完成 **PDF 全文双语对照翻译**（保留双栏排版与公式）、**划词翻译**、**文献列表直显中科院分区 / JCR / 影响因子**、**文库知识库问答与溯源**、**AI 精读与文献综述起草**。
 >
-> **English Summary:** AI4Paper is an all-in-one Zotero 7–10 AI plugin and web research workbench ([app.ai4paper.pro/agent](https://app.ai4paper.pro/agent)) featuring layout-preserving full-text PDF bilingual translation, inline translation, JCR/CAS journal ranking columns, personal library Q&A with source citations, multi-paper comparison matrices, and literature review drafting. See [README_EN.md](README_EN.md) for full English documentation and [privacy.html](privacy.html) for privacy details.
+> **English Summary:** AI4Paper is an all-in-one Zotero 7–10 AI plugin and web research workbench ([app.ai4paper.pro/agent](https://app.ai4paper.pro/agent)) featuring layout-preserving full-text PDF bilingual translation, inline translation, JCR/CAS journal ranking columns, personal library Q&A with source citations, multi-paper comparison matrices, and literature review drafting. See [README_EN.md](README_EN.md) for full English documentation.
+
+## 安装方法（Zotero 7 / 8 / 9 / 10）
+
+1. 前往 [Releases 发布页](https://github.com/wdcpclover/ai4paper/releases) 下载最新版 `.xpi` 安装包。
+2. 打开 Zotero → 菜单栏「**工具 → 插件**」→ 点击右上角齿轮 → 选择「**从文件安装附加组件（Install Plugin From File…）**」→ 选中下载好的 `.xpi` 文件并按提示重启。
+3. 不装插件也可直接打开网页版工作台：[app.ai4paper.pro](https://app.ai4paper.pro)，一个账号多端通用。
+
+> 常用专题指南：[Zotero 插件推荐与安装指南](docs/zotero-plugins-guide.md) · [Zotero PDF 全文翻译与双语对照指南](docs/zotero-pdf-translate.md) · [Zotero 期刊分区与影响因子显示指南](docs/zotero-journal-ranking-impact-factor.md) · [官网 Zotero 插件选型指南](https://ai4paper.pro/guide/choose-zotero-plugins/)
 
 ## 为什么是 AI4Paper
 
-- **🧠 生成后回原文核对。** 所有 AI 功能跑在真实文献上——自有 **2.4 亿文献源 + 引文网络索引**,可通过文献编号检查来源；观点、数字和引用仍需逐项核对。
-- **🔁 全流程闭环。** 找文献 → 读文献 → 管文献 → 写综述,一个工作台走完,不用在七八个工具之间来回倒腾。
-- **🌌 多端一个宇宙。** 网页版免安装、Zotero 插件深度集成、微信小程序追刊、浏览器扩展逛学术网站顺手查分区——数据同源,随处接续。
+- **🧠 生成后回原文核对。** 所有 AI 功能跑在真实文献上——覆盖海量真实文献源与引文脉络，可通过文献编号检查来源；观点、数字和引用仍需逐项核对。
+- **🔁 全流程闭环。** 找文献 → 读文献 → 管文献 → 写综述，一个工作台走完，不用在七八个插件之间来回折腾兼容。
+- **🌌 多端一个宇宙。** 网页版免安装、Zotero 插件深度集成、桌面版、Word / WPS 写作插件、微信小程序追刊、浏览器扩展逛学术网站顺手查分区——数据同源，随处接续。
 
 ## 产品矩阵
 
@@ -65,7 +73,7 @@
 
 | | |
 |---|---|
-| 📚 **内置知识库 · 2.4 亿文献源** | 自有 2.4 亿篇文献 + 引文网络索引,整个文献库变成可问答的知识库,观点全程可溯源 |
+| 📚 **内置知识库 · 2.4 亿文献源** | 覆盖 2.4 亿篇真实文献与引文脉络，整个文献库变成可问答的知识库，观点全程可溯源 |
 | 🌐 **PDF 全文翻译** | 整篇 PDF 翻译，尽量保留版式与公式；先核文字层、账号和实时费用 |
 | 🔍 **AI 速搜文献** | 输入中文关键词,AI 自动扩展多组英文检索式,跨多库搜索、按引用排序、一键入库 |
 | ✍️ **AI 一键综述** | 从主题检索与筛选文献，按需要生成综述草稿，并回到原文核对引文 |
@@ -76,12 +84,12 @@
 
 ### 🔍 找文献
 
-- **AI 速搜文献** — 中文关键词自动翻译成多组英文变体,同时搜索多个学术数据库,按引用量排序,一键导入
-- **内置知识库(2.4 亿文献源)** — 自有海量文献 + 引文网络,AI 搜文献、扩展引用、Gap 分析都跑在真实数据上
-- **期刊分级** — 搜索结果自动标注中科院分区、JCR 分区(Q1–Q4)、影响因子、SCIE/SSCI/CSCD/CSSCI 收录情况
+- **AI 速搜文献** — 中文关键词自动翻译成多组英文变体，跨多学术文献源同步检索，按引用量排序，一键导入
+- **内置知识库（2.4 亿文献源）** — 覆盖海量真实文献与引文关系，AI 搜文献、扩展引用、Gap 分析都跑在真实数据上
+- **期刊分级** — 搜索结果自动标注中科院分区、JCR 分区（Q1–Q4）、影响因子、SCIE/SSCI/CSCD/CSSCI 收录情况
 - **中文 PDF 识别** — 中文论文拖入自动识别标题、作者、期刊、摘要、关键词
-- **领域追踪 / 期刊订阅** — 锁定高质量期刊定期检索新论文自动导入;微信小程序订阅期刊,新文提醒一键入库
-- **真假文献识别** — 粘贴参考文献列表,逐条比对权威数据库验证,防止引用 AI 编造的假论文
+- **领域追踪 / 期刊订阅** — 锁定高质量期刊定期检索新论文自动导入；微信小程序订阅期刊，新文提醒一键入库
+- **真假文献识别** — 粘贴参考文献列表，逐条比对权威文献源验证，防止引用 AI 编造的假论文
 
 ### 📖 读文献
 
@@ -200,8 +208,8 @@ AI4Paper 会在 Zotero 文献列表里增加分区、影响因子和收录情况
 - 🌐 官网:[ai4paper.pro](https://ai4paper.pro)
 - 🔍 期刊分区查询(免费):[ai4paper.pro/journal](https://ai4paper.pro/journal/)
 - 📖 使用文档:[ai4paper.pro/docs](https://ai4paper.pro/docs/)
-- 🧭 新手教程:[Zotero AI 插件配置](https://ai4paper.pro/guide/zotero-ai/) · [AI 辅助文献综述](https://ai4paper.pro/guide/literature-review/) · [论文写作全流程](https://ai4paper.pro/guide/paper-writing/) · [AI 辅助写作指南](https://ai4paper.pro/guide/ai-writing/)
-- 📚 GitHub 教程:[教程目录](docs/tutorials/README.md)
+- 🧭 新手教程:[Zotero 插件怎么选](https://ai4paper.pro/guide/choose-zotero-plugins/) · [Zotero AI 插件配置](https://ai4paper.pro/guide/zotero-ai/) · [Zotero PDF 全文翻译](https://ai4paper.pro/guide/pdf-translate/) · [期刊分区查询指南](https://ai4paper.pro/guide/journal-ranking/) · [AI 辅助文献综述](https://ai4paper.pro/guide/literature-review/)
+- 📚 GitHub 教程:[教程目录](docs/tutorials/README.md) · [Zotero 插件推荐与安装指南](docs/zotero-plugins-guide.md) · [Zotero PDF 全文翻译指南](docs/zotero-pdf-translate.md)
 - 📚 GitHub 使用文档:[期刊分区与影响因子](docs/zotero-journal-ranking-impact-factor.md) · [上手与安装](docs/getting-started.md) · [按任务选工具](docs/choose-by-task.md) · [桌面版](docs/desktop-app.md) · [网页工作台](docs/web-workbench.md)
 
 ## 许可
