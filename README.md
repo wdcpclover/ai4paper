@@ -6,7 +6,7 @@
   <img alt="AI4Paper 阅读宇宙" src="docs/assets/readme-banner-light.png" width="100%">
 </picture>
 
-# AI4Paper 阅读宇宙 · Zotero AI 插件
+# AI4Paper（爱为学术）｜Zotero 插件与 AI 论文科研工作台
 
 **简体中文** | [English Documentation (README_EN.md)](README_EN.md)
 
@@ -33,7 +33,7 @@
 2. 打开 Zotero → 菜单栏「**工具 → 插件**」→ 点击右上角齿轮 → 选择「**从文件安装附加组件（Install Plugin From File…）**」→ 选中下载好的 `.xpi` 文件并按提示重启。
 3. 不装插件也可直接打开网页版工作台：[app.ai4paper.pro](https://app.ai4paper.pro)，一个账号多端通用，新注册可享 7 天全功能体验。
 
-> 常用专题指南：[Zotero 插件推荐与安装指南](docs/zotero-plugins-guide.md) · [Zotero PDF 全文翻译与双语对照指南](docs/zotero-pdf-translate.md) · [Zotero 期刊分区与影响因子显示指南](docs/zotero-journal-ranking-impact-factor.md) · [官网 Zotero 插件选型指南](https://ai4paper.pro/guide/choose-zotero-plugins/)
+> 常用专题指南：[Zotero 插件推荐与安装指南](docs/zotero-plugins-guide.md) · [下载论文与知网全文指南](https://ai4paper.pro/guide/download-papers/) · [Zotero PDF 全文翻译与双语对照指南](docs/zotero-pdf-translate.md) · [Zotero 期刊分区与影响因子显示指南](docs/zotero-journal-ranking-impact-factor.md) · [官网 Zotero 插件选型指南](https://ai4paper.pro/guide/choose-zotero-plugins/)
 
 ## 核心能力
 
@@ -95,7 +95,7 @@
 - ⚡ 网页版工作台：[app.ai4paper.pro](https://app.ai4paper.pro)
 - 🌐 官网：[ai4paper.pro](https://ai4paper.pro) · [Zotero 插件专题页](https://ai4paper.pro/zotero/)
 - 🔍 期刊分区免费查询：[ai4paper.pro/journal/](https://ai4paper.pro/journal/)
-- 🧭 科研实操指南：[Zotero 插件选型](https://ai4paper.pro/guide/choose-zotero-plugins/) · [Zotero AI 插件配置](https://ai4paper.pro/guide/zotero-ai/) · [PDF 全文翻译](https://ai4paper.pro/guide/pdf-translate/) · [文献综述流程](https://ai4paper.pro/guide/literature-review/)
+- 🧭 科研实操指南：[下载论文与知网全文](https://ai4paper.pro/guide/download-papers/) · [Zotero 插件选型](https://ai4paper.pro/guide/choose-zotero-plugins/) · [Zotero AI 插件配置](https://ai4paper.pro/guide/zotero-ai/) · [PDF 全文翻译](https://ai4paper.pro/guide/pdf-translate/) · [文献综述流程](https://ai4paper.pro/guide/literature-review/)
 - 🔒 隐私政策：[privacy.html](privacy.html)
 
 ## 许可
