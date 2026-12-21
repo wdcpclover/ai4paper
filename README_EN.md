@@ -19,6 +19,8 @@
 
 </div>
 
+[Download the Zotero plugin](https://ai4paper.pro/zotero/?utm_source=github&utm_medium=readme&utm_campaign=plugin_start#plugin-download) · [Show journal rankings](https://ai4paper.pro/zotero/?utm_source=github&utm_medium=readme&utm_campaign=plugin_start#first-use) · [Try PDF translation](https://ai4paper.pro/zotero/?utm_source=github&utm_medium=readme&utm_campaign=plugin_translate#translate-first) · [First-paper walkthrough (Chinese)](docs/plugin-first-paper.md)
+
 ---
 
 ## Overview

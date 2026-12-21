@@ -1,5 +1,7 @@
 # 上手与安装
 
+[装好后，用一篇论文检查三个功能](plugin-first-paper.md)
+
 当前完整流程见 [Zotero 插件手册](manual/zotero-plugin.md#1-安装登录与第一篇论文)，浏览器使用见 [Web 手册](manual/web-workspace.md)。
 
 1. 从 [Zotero 官方](https://www.zotero.org/download/)安装适合系统的正式 Zotero。

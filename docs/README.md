@@ -1,5 +1,7 @@
 # AI4Paper 中文使用文档
 
+[第一次用插件？按一篇论文走完安装、查刊、试译与 AI 阅读](plugin-first-paper.md)
+
 从[中文手册首页](tutorials/README.md)开始：
 
 - [Web 工作台](manual/web-workspace.md)：研究助理、保存位置、文库导入、PDF 阅读、笔记、素材、写作与引用。

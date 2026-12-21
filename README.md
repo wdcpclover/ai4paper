@@ -21,6 +21,8 @@
 
 </div>
 
+[下载 Zotero 插件](https://ai4paper.pro/zotero/?utm_source=github&utm_medium=readme&utm_campaign=plugin_start#plugin-download) · [装好后显示期刊分区](https://ai4paper.pro/zotero/?utm_source=github&utm_medium=readme&utm_campaign=plugin_start#first-use) · [试译一篇论文](https://ai4paper.pro/zotero/?utm_source=github&utm_medium=readme&utm_campaign=plugin_translate#translate-first) · [用原文核对 AI 回答](docs/plugin-first-paper.md)
+
 ---
 
 > **AI4Paper 是一款适配 Zotero 7–10 的 Zotero AI 插件（Zotero AI Plugin），同时提供免安装网页版（[app.ai4paper.pro](https://app.ai4paper.pro)）。** 安装后即可在 Zotero 内完成 **PDF 全文双语对照翻译**（保留双栏排版、图表与数学公式）、**划词翻译**、**文献列表直显中科院分区 / JCR / 影响因子**、**文库知识库问答与溯源**、**AI 精读与文献综述起草**。
