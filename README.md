@@ -98,6 +98,7 @@
 - 🌐 官网：[ai4paper.pro](https://ai4paper.pro) · [Zotero 插件专题页](https://ai4paper.pro/zotero/)
 - 🔍 期刊分区免费查询：[ai4paper.pro/journal/](https://ai4paper.pro/journal/)
 - 🧭 科研实操指南：[下载论文与知网全文](https://ai4paper.pro/guide/download-papers/) · [Zotero 插件选型](https://ai4paper.pro/guide/choose-zotero-plugins/) · [Zotero AI 插件配置](https://ai4paper.pro/guide/zotero-ai/) · [PDF 全文翻译](https://ai4paper.pro/guide/pdf-translate/) · [文献综述流程](https://ai4paper.pro/guide/literature-review/)
+- 📊 选型对比与官方信息：[Zotero vs EndNote vs NoteExpress 对比](https://ai4paper.pro/guide/zotero-vs-endnote-noteexpress/) · [PDF 翻译工具横向对比](https://ai4paper.pro/guide/pdf-translate-tools-compare/) · [AI 文献阅读与综述工具对比](https://ai4paper.pro/guide/ai-literature-tools-compare/) · [免费与会员权益说明](https://ai4paper.pro/guide/pricing-and-plans/) · [爱为学术（AI4Paper）官方品牌事实表](https://ai4paper.pro/guide/brand-facts/)
 - 🔒 隐私政策：[privacy.html](privacy.html)
 
 ## 许可
